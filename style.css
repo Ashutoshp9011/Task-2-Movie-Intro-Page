@@ -1,0 +1,72 @@
+@font-face {
+    font-family:"low";
+    src: url(./AnyConv.com__VTCGoblinHand.woff2);
+}
+@font-face {
+    font-family: "ashu";
+    src: url(./AnyConv.com__Kugile_Demo.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(21, 21, 21);
+   
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(./avatar.jpg);
+    background-size:contain;
+    background-position: right;
+    background-color: black;
+    background-repeat: no-repeat;
+     padding: 250px;
+    
+}
+h1{
+    text-align: left;
+    color:white;
+    font-family:low;
+    font-size:400px;
+    font-weight:600;
+}
+h5{
+    text-align: left;
+    color: white;
+    font-family:low;
+    padding: 10px;
+    padding-left:300px;
+    font-size:80px;
+    font-weight:100
+
+}
+
+button{
+   font-size:70px;
+   font-family:ashu;
+   padding-left: 50px;
+   padding-right: 50px;
+  padding-top: 20px;
+   margin-left:2600px;
+   margin-top: 1800px;
+   color: white;
+   background-color: transparent;
+   border:solid white;
+  border-radius:30px;
+  text-align: center;
+
+}
+h3{
+    text-align: center;
+    color: white;
+    font-family:ashu;
+    font-size:80px;
+    font-weight:100;
+    margin-top: -1500px;
+}
